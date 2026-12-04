@@ -3,7 +3,7 @@ include $(TOPDIR)/rules.mk
 PKG_NAME:=coredns
 # renovate: datasource=github-releases depName=coredns/coredns extractVersion=^v(?<version>\d+\.\d+\.\d+)$
 PKG_VERSION:=1.15.0
-PKG_RELEASE:=2
+PKG_RELEASE:=3
 
 PKG_SOURCE_PROTO:=git
 PKG_SOURCE_URL:=https://github.com/coredns/coredns.git
@@ -32,7 +32,7 @@ GO_PKG_LDFLAGS_X:= \
 # renovate: datasource=go depName=coredns-netbox-plugin packageName=github.com/oz123/coredns-netbox-plugin
 COREDNS_NETBOX_VERSION:=v0.4.0
 # renovate: datasource=git-refs depName=coredns-finalizer packageName=https://github.com/tmeckel/coredns-finalizer branch=master
-COREDNS_FINALIZE_VERSION:=fef8501d6f0ed6f67d7e50b41bdcbe8569d085d5
+COREDNS_FINALIZE_VERSION:=5a57d58b3bb9ab6278ed4322c1654d6af6b7be58
 # renovate: datasource=git-refs depName=multicluster packageName=https://github.com/coredns/multicluster branch=main
 COREDNS_MULTICLUSTER_VERSION:=edbcb64886f6ea1418db002e93ee5a2743ddcfc2
 # renovate: datasource=go depName=wgsd packageName=github.com/jwhited/wgsd
