@@ -27,7 +27,7 @@ define Download/lldap-frontend
   URL:=https://github.com/lldap/lldap/releases/download/v$(PKG_VERSION)/
   URL_FILE:=amd64-lldap.tar.gz
   FILE:=$(FRONTEND_FILE)
-  HASH:=e80b50ef39be61de9f1d75182b1e1fa5d82c672261c7e34fd8ffec5455ed3883
+  HASH:=6e670c299dfaa8f36ce8e07af39355bddd9ff826c1e433c2380d4bd6283b0290
 endef
 
 define Package/lldap
