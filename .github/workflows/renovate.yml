@@ -53,7 +53,7 @@ jobs:
             "ghcr.io/renovatebot/renovate:$RENOVATE_VERSION" \
             renovate-config-validator /renovate.json
 
-      - uses: renovatebot/github-action@v48.0.1
+      - uses: renovatebot/github-action@v48.0.2
         with:
           token: ${{ secrets.RENOVATE_TOKEN }}
           renovate-version: ${{ env.RENOVATE_VERSION }}
