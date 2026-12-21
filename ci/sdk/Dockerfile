@@ -17,10 +17,11 @@ FROM ghcr.io/openwrt/sdk:${SDK_TAG}
 
 # Commit of the packages feed (openwrt-25.12 branch) to build against,
 # instead of the release commit the SDK pins (golang 1.26.9 / 1.27.1).
-# This one has golang 1.26.10 and 1.27.3, which pathosd, zoneomatic and
-# nebula need. Bump it to a newer openwrt-25.12 commit to move the
-# toolchains; the SDK itself (base feed, target toolchain) stays at SDK_TAG.
-ARG PACKAGES_REV=e9a1c22d1bebc97c71a8e5a4036f4a4935b85dda
+# This one has golang 1.26.12 and 1.27.5 (pathosd 0.18.1 needs go >= 1.27.5;
+# zoneomatic and nebula also build with 1.27). Bump it to a newer
+# openwrt-25.12 commit to move the toolchains; the SDK itself (base feed,
+# target toolchain) stays at SDK_TAG.
+ARG PACKAGES_REV=f2ace2d129a2c762adc5cb21deae7f4130ba243e
 
 # Host toolchain packages (names in the packages feed) to prebuild, in
 # build order: the default Go, Go 1.27 (authelia), Rust, Python 3 (also
