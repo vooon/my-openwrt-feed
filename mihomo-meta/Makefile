@@ -2,7 +2,7 @@ include $(TOPDIR)/rules.mk
 
 PKG_NAME:=mihomo-meta
 # renovate: datasource=github-releases depName=MetaCubeX/mihomo
-PKG_VERSION:=1.19.35
+PKG_VERSION:=1.19.36
 PKG_RELEASE:=1
 
 PKG_SOURCE_PROTO:=git
